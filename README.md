@@ -2,6 +2,12 @@
   <h1><b>♻️ waste-material-classifier</b></h1>
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/speedyk-005/waste-material-classifier/main/banner.jpg" alt="Three clear recycling bins labeled glass, paper, and plastic" width="720"/>
+  <br/>
+  <sub>Photo by <a href="https://www.pexels.com/es-es/foto/gente-vaso-cristal-vidrio-6591427/">cottonbro studio</a> on Pexels (optional attribution; free to use under Pexels license)</sub>
+</p>
+
 ## The Problem
 
 Manual waste sorting breaks down when items are ambiguous, worn, damaged, or mixed; such as food-soiled cardboard, tinted or broken glass, crushed cans, layered packaging, or thin `trash`. Even people who genuinely want to recycle often hesitate at the bin because material rules vary by municipality and real-world items rarely look like textbook samples.
