@@ -12,8 +12,6 @@
 
 Manual waste sorting breaks down when items are ambiguous, worn, damaged, or mixed; such as food-soiled cardboard, tinted or broken glass, crushed cans, layered packaging, or thin `trash`. Even people who genuinely want to recycle often hesitate at the bin because material rules vary by municipality and real-world items rarely look like textbook samples.
 
-At higher volumes, human-only sorting becomes slow, expensive, and inconsistent. Contamination spreads across entire batches when a few misidentified items slip through, turning recoverable materials into rejected loads and reducing the value of downstream recycling streams.
-
 Everyday images carry strong visual cues (texture, sheen, translucency, deformation, and packaging context); yet without automated material recognition, those signals rarely translate into fast, repeatable triage decisions.
 
 ## The Machine Learning Solution
